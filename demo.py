@@ -29,7 +29,7 @@ for index, row in df.iterrows():
         call = client.calls.create(
             to=f"+{str(phone)}",
             from_=from_number,
-            twiml=f"<Response><Say>Hello {name}, this is a free trial automated call from Python. Good boy</Say></Response>"
+            
         )
 
         print("Call started. SID:", call.sid)
