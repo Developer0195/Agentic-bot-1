@@ -6,3 +6,12 @@ pandas
 openpyxl
 sqlalchemy
 supabase
+pydantic
+crewai
+langchain
+langchain-openai
+langchain-google-genai
+langchain-community
+faiss-cpu
+pypdf
+python-multipart
